@@ -30,10 +30,7 @@ Bạn cần: WiFi nhà loại **2.4 GHz** (mèo không bắt được WiFi 5 GHz
 <img src="docs/screens/setup.png" width="264" alt="Chế độ cài WiFi">
 
 **Bước 2: Cho điện thoại vào WiFi của mèo.** Vào *Cài đặt → WiFi* trên điện thoại, chọn mạng
-**`CatBot-XXXX`** (XXXX là 4 ký tự riêng của từng con mèo), nhập mật khẩu **`12345678`**.
-
-> Điện thoại có thể báo *"Mạng không có Internet"*. Bấm **"Giữ kết nối"** hoặc **"Vẫn dùng
-> mạng này"**, vì đây là mạng riêng của mèo nên không có Internet là bình thường.
+**`CatBot-XXXX`** (XXXX là 4 ký tự riêng của từng con mèo). Không cần mật khẩu.
 
 **Bước 3: Mở trang cài đặt (cổng captive).**
 - **Android:** một thông báo *"Đăng nhập vào mạng"* sẽ hiện ra. Bấm vào thông báo đó.
@@ -51,7 +48,7 @@ Bạn cần: WiFi nhà loại **2.4 GHz** (mèo không bắt được WiFi 5 GHz
 
 - ✅ **Thành công:** mèo kêu vui, đôi mắt hiện lại, trang web báo *đã kết nối*. WiFi
   `CatBot-XXXX` tự tắt sau vài giây và điện thoại quay về WiFi nhà.
-- ❌ **Sai mật khẩu:** mèo kêu buồn, mắt buồn, dưới mắt hiện **WiFi gạch chéo nhấp nháy**,
+- ❌ **Sai mật khẩu:** mèo kêu buồn, mắt buồn, dưới mắt hiện **WiFi + ✕ nhấp nháy**,
   trang web báo lỗi. Nhập lại mật khẩu rồi bấm Lưu.
 
   <img src="docs/screens/setup_failed.png" width="264" alt="Sai WiFi">
@@ -79,8 +76,8 @@ kêu**. Mèo không nói được lúc này vì nói chuyện cần Internet.
 
 | Thời gian mất WiFi | Mèo làm gì | Màn hình |
 |---|---|---|
-| Ngay lập tức | Biểu tượng WiFi ở góc **gạch chéo, nhấp nháy**. Mèo thử kết nối lại **mỗi 10 giây**, mỗi lần chờ tối đa 15 giây. | <img src="docs/screens/wifi_lost.png" width="200"> |
-| Sau **30 giây** | Mèo **kêu một tiếng báo**, mắt **buồn**, biểu tượng WiFi gạch chéo hiện ở dưới trong 3 giây. Mèo vẫn tiếp tục thử lại. | |
+| Ngay lập tức | Biểu tượng WiFi ở góc **nhấp nháy**. Mèo thử kết nối lại **mỗi 10 giây**, mỗi lần chờ tối đa 15 giây. | <img src="docs/screens/wifi_lost.png" width="200"> |
+| Sau **30 giây** | Mèo **kêu một tiếng báo**, mắt **buồn**, dưới mắt hiện **WiFi + ✕** trong 3 giây. Mèo vẫn tiếp tục thử lại. | |
 | Sau **5 phút** | Mèo **tự bật lại chế độ cài WiFi** (biểu tượng phát sóng như mục 1) để bạn đổi sang mạng khác nếu cần. Mèo **vẫn âm thầm thử lại mạng cũ mỗi 30 giây**. | <img src="docs/screens/setup.png" width="200"> |
 | Mạng có lại | Mèo **tự kết nối lại**, kêu vui, trở về mặt mèo, không cần bạn làm gì. | <img src="docs/screens/idle.png" width="200"> |
 
@@ -134,7 +131,7 @@ Mèo chỉ xoá WiFi. **Âm lượng** và **bộ não AI** vẫn giữ nguyên.
 | **Giữ 4 giây** | Xoá WiFi, mở màn hình cài đặt (mục 4) |
 
 Mỗi lần chỉnh âm lượng, phía dưới màn hình hiện **loa và thanh mức âm**, mèo kêu "bíp" cho bạn
-nghe thử. Mức âm lượng được lưu lại. Khi **tắt tiếng**, góc phải luôn hiện loa gạch chéo.
+nghe thử. Mức âm lượng được lưu lại. Khi **tắt tiếng**, góc phải luôn hiện loa có ✕.
 
 | Âm lượng 70% | Tắt tiếng |
 |---|---|
@@ -160,22 +157,22 @@ Nút này **không** khởi động lại mèo. Nút khởi động lại (reset
 |---|---|---|
 | Trái trên | Sóng WiFi 1–3 vạch | Đã kết nối, vạch càng nhiều sóng càng mạnh |
 | Trái trên | Sóng WiFi nhấp nhô | Đang kết nối |
-| Trái trên | WiFi gạch chéo nhấp nháy | Mất WiFi, đang thử lại |
-| Trái trên + dưới mắt | Biểu tượng phát sóng | Chế độ cài WiFi: vào mạng `CatBot-XXXX` để cài |
+| Trái trên | WiFi nhấp nháy | Mất WiFi, đang thử lại |
+| Trái trên + dưới mắt | Biểu tượng phát sóng `((•))` | Chế độ cài WiFi: vào mạng `CatBot-XXXX` để cài |
 | Trái giữa | Micro | Mèo đang nghe bạn nói |
 | Trái giữa | Đám mây | Đang nói chuyện với AI |
 | Phải trên | Pin | Mức pin; nhấp nháy là pin yếu |
-| Phải giữa | Loa gạch chéo | Đang tắt tiếng |
+| Phải giữa | Loa có ✕ | Đang tắt tiếng |
 
 ### Thông báo ngắn ở dưới (mắt vẫn hiện, tự tắt sau vài giây)
 | Hình | Ý nghĩa |
 |---|---|
 | <img src="docs/screens/volume70.png" width="200"> | Vừa chỉnh âm lượng |
-| <img src="docs/screens/ai_error.png" width="200"> | **Mây gạch chéo:** không nói chuyện được với AI (mạng chập chờn hoặc hết lượt trong ngày). Chạm đầu để thử lại |
-| <img src="docs/screens/wifi_lost.png" width="200"> | **WiFi gạch chéo:** mất WiFi hơn 30 giây |
+| <img src="docs/screens/ai_error.png" width="200"> | **Mây + ✕:** không nói chuyện được với AI (mạng chập chờn hoặc hết lượt trong ngày). Chạm đầu để thử lại |
+| <img src="docs/screens/wifi_lost.png" width="200"> | **WiFi + ✕:** mất WiFi hơn 30 giây |
 | <img src="docs/screens/battery_low.png" width="200"> | **Pin nhấp nháy:** pin yếu, hãy thay pin hoặc cắm sạc |
 | <img src="docs/screens/setup.png" width="200"> | **Phát sóng:** chế độ cài WiFi (mục 1) |
-| <img src="docs/screens/setup_failed.png" width="200"> | **WiFi gạch chéo khi đang cài:** sai mật khẩu WiFi, nhập lại |
+| <img src="docs/screens/setup_failed.png" width="200"> | **WiFi + ✕ khi đang cài:** sai mật khẩu WiFi nhà, nhập lại |
 
 ### Biểu cảm của mèo
 | Hình | Ý nghĩa |
@@ -201,7 +198,7 @@ Nút này **không** khởi động lại mèo. Nút khởi động lại (reset
 
 - Biểu tượng pin ở góc phải trên cho biết mức pin.
 - **Pin yếu (khoảng 15%):** mèo kêu báo, mắt buồn, pin nhấp nháy. Hãy thay pin hoặc cắm cáp USB-C.
-- **Gần cạn (khoảng 3%):** mèo hiện pin rỗng kèm "Zz" rồi tự tắt để bảo vệ pin. Thay pin hoặc
+- **Gần cạn (khoảng 3%):** mèo hiện pin rỗng kèm mặt trăng rồi tự tắt để bảo vệ pin. Thay pin hoặc
   cắm sạc, rồi **bấm nút bên hông** để đánh thức.
 - Nên dùng **pin alkaline**. Pin sạc NiMH có điện áp thấp hơn nên mèo có thể tắt sớm khi nói to.
 
@@ -225,11 +222,11 @@ Danh sách phiên bản: mục **[Releases](../../releases)** của trang này.
 | Hiện tượng | Cách xử lý |
 |---|---|
 | Không thấy WiFi `CatBot-XXXX` | Giữ nút bên hông 4 giây để mở lại chế độ cài đặt |
-| Đã vào WiFi mèo nhưng không thấy trang cài đặt | Mở trình duyệt, gõ `192.168.4.1`. Tắt dữ liệu di động nếu điện thoại cứ chuyển sang 4G |
-| Đang cài WiFi thì hiện WiFi gạch chéo | Sai mật khẩu WiFi nhà, hoặc WiFi là loại 5 GHz. Nhập lại |
-| WiFi gạch chéo nhấp nháy mãi | Router tắt hoặc mèo ở quá xa. Đưa mèo lại gần router; sau 5 phút mèo tự bật chế độ cài WiFi để bạn đổi mạng |
+| Đã vào WiFi mèo nhưng không thấy trang cài đặt | Mở trình duyệt, gõ `192.168.4.1` |
+| Đang cài WiFi thì hiện WiFi + ✕ | Sai mật khẩu WiFi nhà, hoặc WiFi là loại 5 GHz. Nhập lại |
+| Biểu tượng WiFi nhấp nháy mãi | Router tắt hoặc mèo ở quá xa. Đưa mèo lại gần router; sau 5 phút mèo tự bật chế độ cài WiFi để bạn đổi mạng |
 | Chạm đầu nhưng mèo chỉ kêu "meo" | Mèo chưa có Internet (xem biểu tượng WiFi), hoặc chưa được cài bộ não AI (liên hệ người bán) |
-| Hiện mây gạch chéo | Mạng chập chờn hoặc hết lượt AI trong ngày. Chạm đầu để thử lại, hoặc để một lúc |
+| Hiện mây + ✕ | Mạng chập chờn hoặc hết lượt AI trong ngày. Chạm đầu để thử lại, hoặc để một lúc |
 | Mèo không nghe ra lúc mình nói xong | Nói gần hơn, giảm tiếng ồn, nói xong im hẳn khoảng 1 giây |
 | Chạm đầu không ăn, hoặc tự nhận chạm | Tắt rồi bật lại mèo, **không chạm vào đầu lúc bật** |
 | Màn hình tối hẳn ngay sau khi bật | Có thể bạn đã giữ nút bên hông lúc cắm nguồn. Nhả nút, rút nguồn rồi cắm lại |
@@ -248,4 +245,5 @@ Key chỉ lưu trong chip của mèo, không có trong phần mềm và không b
 cài đặt. Xoá WiFi không xoá key.
 </details>
 
-<sub>Trang này chỉ chứa phần mềm đã đóng gói (`firmware.bin`) để mèo tự cập nhật, không có mã nguồn.</sub>
+<sub>Trang này chỉ chứa phần mềm đã đóng gói (`firmware.bin`) để mèo tự cập nhật, không có mã nguồn.
+Biểu tượng: [pixelarticons](https://github.com/halfmage/pixelarticons) (MIT).</sub>
